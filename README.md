@@ -1,34 +1,35 @@
-![Gabriel Medeiros — Creative Developer](assets/living-matter.svg)
+![Gabriel Medeiros — Software Developer](assets/living-matter.svg)
 
-**Creative Developer · Desenvolvimento web e software · Brasil**
+**Software Developer · Computer Science Student · Brazil**
 
-Crio experiências digitais que unem identidade visual, movimento e engenharia de software. Meu foco é transformar ideias em interfaces autorais e produtos digitais funcionais.
+I'm a software developer and Computer Science student driven by engineering, entrepreneurship and creative technology.
 
-## 01 / Selected work
+My technical interests center on backend development, software and systems architecture, and intelligent systems. I explore AI-assisted development and automation as tools to build reliable software and digital products.
+
+## 01 / Technical direction
+
+| Core focus | Complementary interests |
+| :--- | :--- |
+| Backend development & APIs | Artificial intelligence & automation |
+| Software & systems architecture | SaaS & technology entrepreneurship |
+| Databases, testing & security | Creative development & interactive experiences |
+| Cloud & distributed systems | Product development |
+
+These are areas of study and professional growth, not claims of specialization or seniority.
+
+## 02 / Selected work
 
 ### VÉRAN — Private Retreat
 
-Um resort alpino fictício, traduzido em uma experiência digital imersiva. Projeto autoral de portfólio com direção artística, storytelling visual, motion design, apresentação interativa de suítes e fluxo demonstrativo de reservas.
+An immersive conceptual hospitality website exploring creative development, visual storytelling, motion design and interactive experiences. Built with HTML, CSS and JavaScript, with a demonstrative booking flow.
 
-`HTML` · `CSS` · `JavaScript` · `Vercel`
+[Live project ↗](https://veran-private-retreat.vercel.app) · [Repository ↗](https://github.com/cruzzzgm/veran-private-retreat)
 
-[Explorar experiência ↗](https://veran-private-retreat.vercel.app) · [Código-fonte ↗](https://github.com/cruzzzgm/veran-private-retreat)
-
----
-
-## 02 / What I build
-
-| Creative development | Software & digital products |
-| :--- | :--- |
-| Sites autorais e experiências interativas | Sistemas web e automação de processos |
-| Interfaces responsivas e motion para web | Produtos digitais e integrações |
-| Direção visual e desenvolvimento front-end | Soluções orientadas às necessidades do negócio |
-
-## 03 / Tools & exploration
+## 03 / Tools & learning
 
 `HTML` · `CSS` · `JavaScript` · `Git` · `GitHub` · `Vercel`
 
-Atualmente explorando motion procedural, WebGL e novas formas de integrar design, código e interatividade. Utilizo IA como ferramenta no processo criativo e de desenvolvimento.
+Currently developing my foundations in backend engineering, system design and Computer Science, while applying AI-assisted workflows to real projects.
 
 ## 04 / Connect
 
@@ -36,5 +37,4 @@ Atualmente explorando motion procedural, WebGL e novas formas de integrar design
 
 ---
 
-**Design. Code. Motion.**  
-*Always in motion.*
+**Engineering. Intelligence. Creativity.**
