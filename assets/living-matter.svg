@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-labelledby="title desc">
+<title id="title">Gabriel Medeiros — Creative Developer</title><desc id="desc">Black editorial banner with organic chrome filaments in blue, violet and red.</desc>
+<defs>
+<linearGradient id="chrome" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#06070c"/><stop offset=".14" stop-color="#2858d9"/><stop offset=".25" stop-color="#e8f2ff"/><stop offset=".32" stop-color="#718bac"/><stop offset=".40" stop-color="#111524"/><stop offset=".52" stop-color="#6940de"/><stop offset=".61" stop-color="#f3edff"/><stop offset=".68" stop-color="#373047"/><stop offset=".81" stop-color="#c91e48"/><stop offset=".90" stop-color="#f0a9bc"/><stop offset="1" stop-color="#101019"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="1"><stop stop-color="#6e9fff"/><stop offset=".45" stop-color="#e9efff"/><stop offset="1" stop-color="#7f244b"/></linearGradient>
+<radialGradient id="ambient"><stop stop-color="#18214a" stop-opacity=".6"/><stop offset="1" stop-color="#08080b" stop-opacity="0"/></radialGradient>
+<clipPath id="bounds"><rect width="1200" height="390" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1200" height="390" fill="#08080b"/><ellipse cx="1040" cy="145" rx="410" ry="300" fill="url(#ambient)"/>
+<path d="M880 -48 C790 22 790 82 869 111 C933 136 964 96 1011 120 C1063 146 1003 196 1073 217 C1137 235 1172 170 1220 202 L1250 160 C1179 127 1135 183 1090 166 C1045 147 1097 93 1027 68 C972 48 934 105 888 72 C850 45 897 5 930 -20Z" fill="url(#chrome)" stroke="url(#edge)" stroke-width="1.1" fill-rule="evenodd"/>
+<path d="M1205 80 C1128 56 1102 28 1111 -25 L1078 -28 C1060 30 1103 87 1162 105 C1190 114 1188 144 1158 159 C1107 183 1030 158 996 212 C967 254 1008 287 954 311 C914 329 879 285 832 315 C803 333 798 365 780 410 L833 410 C838 367 859 337 894 353 C951 380 1019 354 1024 298 C1027 265 1006 248 1045 234 C1107 213 1152 251 1198 205 C1244 159 1228 112 1205 80Z" fill="url(#chrome)" stroke="url(#edge)" stroke-width=".8"/>
+<path d="M1200 294 C1154 262 1096 278 1083 321 C1072 352 1097 382 1061 411 L1100 420 C1140 385 1113 354 1133 334 C1154 312 1183 344 1210 357Z" fill="url(#chrome)" stroke="url(#edge)" stroke-width=".8"/>
+<path d="M852 7 C822 43 833 82 873 96 M1018 240 C990 277 1026 308 983 333 M1131 293 C1100 310 1100 337 1111 354" fill="none" stroke="#e6edff" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="773" cy="164" rx="8" ry="4" transform="rotate(-32 773 164)" fill="url(#chrome)"/><ellipse cx="947" cy="249" rx="5" ry="10" transform="rotate(28 947 249)" fill="url(#chrome)"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="64" y="65" fill="#8caaff" font-size="13" letter-spacing="4">INDEPENDENT / CREATIVE DEVELOPMENT</text>
+<text x="60" y="152" fill="#f4f4f7" font-size="76" font-weight="700" letter-spacing="-4">Gabriel</text><text x="60" y="224" fill="#f4f4f7" font-size="76" font-weight="700" letter-spacing="-4">Medeiros.</text>
+<text x="65" y="270" fill="#b5b7c4" font-size="21" letter-spacing="1">Design. Code. Motion.</text>
+<rect x="65" y="304" width="36" height="3" fill="#316bff"/><rect x="104" y="304" width="36" height="3" fill="#914cff"/><rect x="143" y="304" width="36" height="3" fill="#e12d4c"/>
+<text x="65" y="352" fill="#8c8d9c" font-size="12" letter-spacing="2">BRAZIL / DIGITAL EXPERIENCES</text><text x="1135" y="352" text-anchor="end" fill="#b4b6c4" font-size="11" letter-spacing="2">01 — LIVING MATTER</text></g></g></svg>
