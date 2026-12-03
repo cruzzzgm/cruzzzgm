@@ -1,21 +1,40 @@
-## Bem-vindo(a) ao perfil de Gabriel Medeiros 
+![Gabriel Medeiros — Creative Developer](assets/living-matter.svg)
 
- 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
- 
- <br>
- 
-  ### Redes Sociais
- 
-<div> 
-  <a href="https://instagram.com/zenith.xsl" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "https://mail.google.com/mail/u/1/?pli=1#inbox?compose=CrpPbDzDSrdgqDSwZnSVtqlZJSRdmPsgthJkkXwCLxBFSqKVLSKQkJFhqTJDvXgqJKFXpPfzPGWkCMkkgmSB"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/cruzzzgm//" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![snake gif](https://github.com/cruzzzgm/cruzzzgm/blob/output/github-contribution-grid-snake.svg)
+**Creative Developer · Desenvolvimento web e software · Brasil**
 
-</div>
+Crio experiências digitais que unem identidade visual, movimento e engenharia de software. Meu foco é transformar ideias em interfaces autorais e produtos digitais funcionais.
+
+## 01 / Selected work
+
+### VÉRAN — Private Retreat
+
+Um resort alpino fictício, traduzido em uma experiência digital imersiva. Projeto autoral de portfólio com direção artística, storytelling visual, motion design, apresentação interativa de suítes e fluxo demonstrativo de reservas.
+
+`HTML` · `CSS` · `JavaScript` · `Vercel`
+
+[Explorar experiência ↗](https://veran-private-retreat.vercel.app) · [Código-fonte ↗](https://github.com/cruzzzgm/veran-private-retreat)
+
+---
+
+## 02 / What I build
+
+| Creative development | Software & digital products |
+| :--- | :--- |
+| Sites autorais e experiências interativas | Sistemas web e automação de processos |
+| Interfaces responsivas e motion para web | Produtos digitais e integrações |
+| Direção visual e desenvolvimento front-end | Soluções orientadas às necessidades do negócio |
+
+## 03 / Tools & exploration
+
+`HTML` · `CSS` · `JavaScript` · `Git` · `GitHub` · `Vercel`
+
+Atualmente explorando motion procedural, WebGL e novas formas de integrar design, código e interatividade. Utilizo IA como ferramenta no processo criativo e de desenvolvimento.
+
+## 04 / Connect
+
+[LinkedIn ↗](https://www.linkedin.com/in/cruzzzgm/) · [Instagram ↗](https://instagram.com/zenith.xsl)
+
+---
+
+**Design. Code. Motion.**  
+*Always in motion.*
