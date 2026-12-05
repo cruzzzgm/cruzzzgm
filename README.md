@@ -1,40 +1,46 @@
 ![Gabriel Medeiros — Software Developer](assets/living-matter.svg)
 
-**Software Developer · Computer Science Student · Brazil**
+### Software developer & Computer Science student
 
-I'm a software developer and Computer Science student driven by engineering, entrepreneurship and creative technology.
+Based in São Paulo, Brazil. I build software and digital experiences at the intersection of engineering, design and technology.
 
-My technical interests center on backend development, software and systems architecture, and intelligent systems. I explore AI-assisted development and automation as tools to build reliable software and digital products.
-
-## 01 / Technical direction
-
-| Core focus | Complementary interests |
-| :--- | :--- |
-| Backend development & APIs | Artificial intelligence & automation |
-| Software & systems architecture | SaaS & technology entrepreneurship |
-| Databases, testing & security | Creative development & interactive experiences |
-| Cloud & distributed systems | Product development |
-
-These are areas of study and professional growth, not claims of specialization or seniority.
-
-## 02 / Selected work
-
-### VÉRAN — Private Retreat
-
-An immersive conceptual hospitality website exploring creative development, visual storytelling, motion design and interactive experiences. Built with HTML, CSS and JavaScript, with a demonstrative booking flow.
-
-[Live project ↗](https://veran-private-retreat.vercel.app) · [Repository ↗](https://github.com/cruzzzgm/veran-private-retreat)
-
-## 03 / Tools & learning
-
-`HTML` · `CSS` · `JavaScript` · `Git` · `GitHub` · `Vercel`
-
-Currently developing my foundations in backend engineering, system design and Computer Science, while applying AI-assisted workflows to real projects.
-
-## 04 / Connect
-
-[LinkedIn ↗](https://www.linkedin.com/in/cruzzzgm/) · [Instagram ↗](https://instagram.com/zenith.xsl)
+My interests span backend development, systems architecture, automation and digital product development.
 
 ---
 
-**Engineering. Intelligence. Creativity.**
+## 01 — Selected work
+
+### VÉRAN / Private Retreat
+
+An immersive hospitality website concept exploring visual storytelling, motion and interactive experiences, with a demonstrative booking flow.
+
+`HTML` · `CSS` · `JavaScript`
+
+[Explore the experience ↗](https://veran-private-retreat.vercel.app) &nbsp; / &nbsp; [Source code ↗](https://github.com/cruzzzgm/veran-private-retreat)
+
+---
+
+## 02 — Technical direction
+
+| Engineering | Digital experiences |
+| :--- | :--- |
+| Backend development & APIs | Creative development & motion |
+| Software & systems architecture | Web experiences & SaaS |
+| Databases, testing & security | AI & automation |
+| Cloud & distributed systems | Digital product development |
+
+These are areas of ongoing study and professional development.
+
+### Tools
+
+`HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; `Git` &nbsp; `GitHub` &nbsp; `Vercel`
+
+---
+
+## 03 — Connect
+
+[LinkedIn ↗](https://www.linkedin.com/in/cruzzzgm/) &nbsp; / &nbsp; [Instagram ↗](https://www.instagram.com/medeir0s.crz/)
+
+---
+
+<sub>ENGINEERING. INTELLIGENCE. CREATIVITY.</sub>
